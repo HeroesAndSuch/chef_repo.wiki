@@ -23,6 +23,7 @@ $env:GEM_PATH = "$env:USERPROFILE\.chefdk\gem\ruby\2.0.0;C:\opscode\chefdk\embed
 ```
 chef verify
 ```
+
 ### Configure Git
 * Configure git:
 ```
@@ -35,11 +36,19 @@ git config --glboal user.email "YOUR_EMAIL_ADDRESS"
 ```
 * Go to https://github.com/settings/ssh
 * Click **Add Key** and paste your public key from `C:\Users\YOUR_USERNAME\.ssh\github_rsa.pub`
+* Add the following ssh config so it knows which key to use. Edit `C:\Users\YOUR_USERNAME\.ssh\config`
+```
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/github_rsa
+```
 * After this is saved, try cloning the git repo:
 ```
 git clone git@github.com:HeroesAndSuch/chef_repo.git
 ```
 * If it successfully clones, Git/Github is all setup!
+
 ### Setup Chef and Knife
 * Go to https://chef.syndicate.pw/organizations/has and log in using the username/pass provided by Nate
 * In the top right, click your name and select **My Profile**
