@@ -15,6 +15,7 @@ Spinning up a new VM is pretty easy. Lets spin up an ubuntu 14.04 machine for fu
                                     --size 512mb \
                                     --ssh-keys YOUR_SSH_ID_HERE \
 ```
+* That should be it! If it doesn't bootstrap and show up in https://chef.syndicate.pw/organizations/has/nodes for some reason, check the troubleshooting steps below.
 
 ## Bootstrapping a machine if auto-bootstrap fails
 Sometimes the bootstrap will timeout if it takes too long to spin up, so you can bootstrap the machine with this one command:
