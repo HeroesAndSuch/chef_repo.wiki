@@ -16,6 +16,17 @@ Spinning up a new VM is pretty easy. Lets spin up an ubuntu 14.04 machine for fu
                                     --ssh-keys YOUR_SSH_ID_HERE \
 ```
 
+## Bootstrapping a machine if auto-bootstrap fails
+Sometimes the bootstrap will timeout if it takes too long to spin up, so you can bootstrap the machine with this one command:
+```
+knife bootstrap IP_ADDRESS_OF_INSTANCE
+```
+The IP address if given back to you when the VM is spun up, but if you can't find it for whatever reason, you can use this command to discover it:
+```
+knife digital_ocean droplet list
+```
+This will show the IP for every instance and you can continue to boot strap it with the command above.
+
 ## Customizing further
 
 ### List available base OS Images
