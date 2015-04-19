@@ -18,6 +18,20 @@ Spinning up a new VM is pretty easy. Lets spin up an ubuntu 14.04 machine for fu
 ```
 * That should be it! If it doesn't bootstrap and show up in https://chef.syndicate.pw/organizations/has/nodes for some reason, check the troubleshooting steps below.
 
+
+## Bootstrapping with a specific runlist
+This is the same as above, but you can include a specific runlist to go with it, such as:
+```
+ knife digital_ocean droplet create --server-name YOUR_NEW_SERVER_NAME_HERE \
+                                    --image ubuntu-14-04-x64 \
+                                    --location nyc3 \
+                                    --size 512mb \
+                                    --ssh-keys YOUR_SSH_ID_HERE \
+                                    --bootstrap \
+                                    --run-list "recipe[apt],recipe[has_mumble]" \
+```
+* The above command will make sure apt-get upgrade is run and then it applies the has_mumble cookbook.
+
 ## Bootstrapping a machine if auto-bootstrap fails
 Sometimes the bootstrap will timeout if it takes too long to spin up, so you can bootstrap the machine with this one command:
 ```
