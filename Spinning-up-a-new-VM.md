@@ -14,6 +14,7 @@ Spinning up a new VM is pretty easy. Lets spin up an ubuntu 14.04 machine for fu
                                     --location nyc3 \
                                     --size 512mb \
                                     --ssh-keys YOUR_SSH_ID_HERE \
+                                    --bootstrap \
 ```
 * That should be it! If it doesn't bootstrap and show up in https://chef.syndicate.pw/organizations/has/nodes for some reason, check the troubleshooting steps below.
 
