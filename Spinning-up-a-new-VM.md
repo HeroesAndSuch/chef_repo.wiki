@@ -27,6 +27,10 @@ knife digital_ocean droplet list
 ```
 This will show the IP for every instance and you can continue to boot strap it with the command above.
 
+## Other bootstrapping troubleshooting steps
+### `ERROR: Net::SSH::HostKeyMismatch: fingerprint`
+If you get an error that contains `ERROR: Net::SSH::HostKeyMismatch: fingerprint` then it is probably re-using an IP from a previous provision. You must clean up the ~/.ssh/known_hosts file and try to bootstrap it using the above command.
+
 ## Customizing further
 
 ### List available base OS Images
