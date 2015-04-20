@@ -15,6 +15,7 @@ Spinning up a new VM is pretty easy. Lets spin up an ubuntu 14.04 machine for fu
                                     --size 512mb \
                                     --ssh-keys YOUR_SSH_ID_HERE \
                                     --bootstrap \
+                                    --run-list "recipe[apt],recipe[has_bootstrap]"
 ```
 * That should be it! If it doesn't bootstrap and show up in https://chef.syndicate.pw/organizations/has/nodes for some reason, check the troubleshooting steps below.
 
@@ -28,7 +29,7 @@ This is the same as above, but you can include a specific runlist to go with it,
                                     --size 512mb \
                                     --ssh-keys YOUR_SSH_ID_HERE \
                                     --bootstrap \
-                                    --run-list "recipe[apt],recipe[has_mumble]" \
+                                    --run-list "recipe[apt],recipe[has_bootstrap],recipe[has_mumble]" \
 ```
 * The above command will make sure apt-get upgrade is run and then it applies the has_mumble cookbook.
 
