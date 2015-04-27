@@ -9,7 +9,7 @@ Spinning up a new VM is pretty easy. Lets spin up an ubuntu 14.04 machine for fu
 * Make note of the ID # that matches your SSH key.
 * Now lets create the VM:
 ```
- knife digital_ocean droplet create --server-name YOUR_SERVER_NAME_HERE \
+ knife digital_ocean droplet create --server-name YOUR_SERVER_NAME_HERE.gamingsyndicate.net \
                                     --image ubuntu-14-04-x64 \
                                     --location nyc3 \
                                     --size 512mb \
@@ -23,7 +23,7 @@ Spinning up a new VM is pretty easy. Lets spin up an ubuntu 14.04 machine for fu
 ## Bootstrapping with a specific runlist
 This is the same as above, but you can include a specific runlist to go with it, such as:
 ```
- knife digital_ocean droplet create --server-name YOUR_NEW_SERVER_NAME_HERE \
+ knife digital_ocean droplet create --server-name YOUR_NEW_SERVER_NAME_HERE.gamingsyndicate.net \
                                     --image ubuntu-14-04-x64 \
                                     --location nyc3 \
                                     --size 512mb \
