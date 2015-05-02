@@ -15,7 +15,7 @@ Install-Module posh-git
 ```
 $env:Path += ";$env:USERPROFILE\.chefdk\gem\ruby\2.0.0\bin;c:\opscode\chefdk\embedded\bin"
 $env:Path += ";$env:C:\Program Files (x86)\Git\cmd"
-$env:Path += ";" + (Get-Item "Env:ProgramFiles(x86)").Value + "\Git\bin"
+$env:Path += ";$env:C:\Program Files (x86)\Git\bin"
 $env:GEM_ROOT = "c:\opscode\chefdk\embedded\lib\ruby\gems\2.0.0"
 $env:GEM_HOME = "$env:USERPROFILE\.chefdk\gem\ruby\2.0.0"
 $env:GEM_PATH = "$env:USERPROFILE\.chefdk\gem\ruby\2.0.0;C:\opscode\chefdk\embedded\lib\ruby\gems\2.0.0"
