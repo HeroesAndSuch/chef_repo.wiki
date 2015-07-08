@@ -6,6 +6,7 @@ Here are the steps for getting a fresh machine setup from nothing to a full conf
 * Install the Chef DK - https://downloads.chef.io/chef-dk/windows/#/
 * Install git for windows - https://msysgit.github.io/
  * Select "Use Git from the windows Command Prompt" when asked
+ * Select the defaults for the other options
 * Launch Powershell as Administrator and run:
 ```
 Set-ExecutionPolicy RemoteSigned -Scope CurrentUser -Confirm
