@@ -15,12 +15,12 @@ Install-Module posh-git
 ```
 * Edit your powershell profile: `C:\Users\YOUR_USERNAME\Documents\WindowsPowerShell\profile.ps1` (Create this path and file if it does not exist). Save the following into your profile:
 ```
-$env:Path += ";$env:USERPROFILE\.chefdk\gem\ruby\2.0.0\bin;c:\opscode\chefdk\embedded\bin"
+$env:Path += ";$env:USERPROFILE\.chefdk\gem\ruby\2.1.0\bin;c:\opscode\chefdk\embedded\bin"
 $env:Path += ";$env:C:\Program Files (x86)\Git\cmd"
 $env:Path += ";$env:C:\Program Files (x86)\Git\bin"
-$env:GEM_ROOT = "c:\opscode\chefdk\embedded\lib\ruby\gems\2.0.0"
-$env:GEM_HOME = "$env:USERPROFILE\.chefdk\gem\ruby\2.0.0"
-$env:GEM_PATH = "$env:USERPROFILE\.chefdk\gem\ruby\2.0.0;C:\opscode\chefdk\embedded\lib\ruby\gems\2.0.0"
+$env:GEM_ROOT = "c:\opscode\chefdk\embedded\lib\ruby\gems\2.1.0"
+$env:GEM_HOME = "$env:USERPROFILE\.chefdk\gem\ruby\2.1.0"
+$env:GEM_PATH = "$env:USERPROFILE\.chefdk\gem\ruby\2.1.0;C:\opscode\chefdk\embedded\lib\ruby\gems\2.1.0"
 ```
 * In non-admin powershell, run chef verify to confirm chefdk is installed correctly and the paths work as expected:
 ```
