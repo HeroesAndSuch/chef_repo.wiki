@@ -105,7 +105,7 @@ knife digital_ocean droplet list
 If everything above is setup and working well, you should now be ready to spin up nodes and writing chef code!
 
 Sources:
-ChefDK - https://docs.chef.io/install_dk.html
-PsGet - http://psget.net/
-posh-git - https://github.com/dahlbyk/posh-git
-knife digital_ocean - https://github.com/rmoriz/knife-digital_ocean
+* ChefDK - https://docs.chef.io/install_dk.html
+* PsGet - http://psget.net/
+* posh-git - https://github.com/dahlbyk/posh-git
+* knife digital_ocean - https://github.com/rmoriz/knife-digital_ocean
